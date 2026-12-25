@@ -25,7 +25,7 @@ reusing code.
 Bids and asks that trade against each other, with v4 for custody, settlement or routing.
 
 - [Async Swap](https://github.com/asyncswap/contracts) - Fully onchain orderbook where every swap is a limit order: it fills from the best resting order or the pool, and the rest waits on the book.
-- [Async Swap Orderbook](https://github.com/asyncswap/orderbook) - Fully onchain, peer-to-peer orderbook for trades of any size, with price-time priority, partial fills and flash fills. Clearing a price level costs the same gas for one order or a thousand. No admin or upgrades; unaudited and not yet deployed.
+- [Async Swap Orderbook](https://github.com/asyncswap/orderbook) - Fully onchain, peer-to-peer orderbook for trades of any size, with price-time priority, partial fills and flash fills. Clearing a price level costs the same gas for one order or a thousand.
 - [DeepState Aggregator Hook](https://github.com/CryptoPoltr/deepstate-uniswap-v4-aggregator-hook) - Routes v4 swaps through DeepState's onchain orderbook.
 - [ShadowBook](https://github.com/cryptanu/ShadowBook-Hook) - Encrypted orderbook that compares orders pair by pair under fully homomorphic encryption (FHE).
 - [SwapbookV2](https://github.com/joyhuang9473/swapbook-v2) - Matches offchain through an EigenLayer AVS and keeps one best price per side onchain.

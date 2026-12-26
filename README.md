@@ -27,7 +27,6 @@ Bids and asks that trade against each other, with v4 for custody, settlement or 
 - [Async Swap](https://github.com/asyncswap/contracts) - Fully onchain orderbook where every swap is a limit order: it fills from the best resting order or the pool, and the rest waits on the book.
 - [Async Swap Orderbook](https://github.com/asyncswap/orderbook) - Fully onchain, peer-to-peer orderbook with price-time priority, partial fills and flash fills. Clearing a price level costs the same gas for one order or a thousand.
 - [DeepState Aggregator Hook](https://github.com/CryptoPoltr/deepstate-uniswap-v4-aggregator-hook) - Routes v4 swaps through DeepState's onchain orderbook.
-- [ShadowBook](https://github.com/cryptanu/ShadowBook-Hook) - Encrypted orderbook that compares orders pair by pair under fully homomorphic encryption (FHE).
 - [SwapbookV2](https://github.com/joyhuang9473/swapbook-v2) - Matches offchain through an EigenLayer AVS and keeps one best price per side onchain.
 - [UniswapV4Hook_Orderbook](https://github.com/OuailT/UniswapV4Hook_Orderbook) - Unfinished hook that bundles the Standard matching engine.
 - [v4-orderbook](https://github.com/standarddotim/v4-orderbook) - Unfinished hook that sends v4 swaps to the Standard matching engine as limit orders.
@@ -59,14 +58,12 @@ Order details stay encrypted until, or after, execution.
 
 - [FheatherX](https://github.com/daveaneo/pheatherx) - Encrypted AMM with limit orders in per-tick buckets.
 - [Iceberg](https://github.com/cNoveron/iceberg-cofhe) - Limit orders with a public price and a hidden size and direction.
-- [ShadowTrade](https://github.com/Najnomics/ShadowTrade) - Limit orders with encrypted price, size and direction.
 - [Susanoo](https://github.com/Jaybee020/Susanoo) - Take-profit and stop-loss orders with encrypted triggers.
 
 ## Order matching and batch auctions
 
 Opposing orders trade with each other first (a coincidence of wants, or CoW). There is no standing orderbook.
 
-- [AIMHook](https://github.com/yusuf-abdoul/AIMSWAP-Hook) - CoW matching on encrypted amounts.
 - [Aura](https://github.com/rainwaters11/Aura) - Batches orders, matches them and sends only the remainder to the pool.
 - [CoW Hook](https://github.com/SecretBalkans/cow-hook) - Unfinished design that proves same-price matches with a Brevis ZK circuit.
 - [Crow](https://github.com/0xfoudy/Crow) - Limit orders plus CoW orders kept in an onchain heap.
@@ -77,7 +74,6 @@ Opposing orders trade with each other first (a coincidence of wants, or CoW). Th
 - [Onyx](https://github.com/ariessa/onyx) - Dark pool that nets shielded intents and swaps only the remainder.
 - [Otter](https://github.com/mansi0xc/otter) - Research prototype of a batch auction with an offchain solver that shares the surplus.
 - [Private CoW Swaps](https://github.com/awesamarth/private-cow-swaps) - Offchain matching by EigenLayer operators, settled in batches.
-- [RecorrHook](https://github.com/danelerr/recorr-hook) - Batches opposing stablecoin flows before using the pool.
 - [UniCow](https://github.com/Sneh1999/UniCow) - EigenLayer operators find CoW matches between swaps.
 - [UniCowV2](https://github.com/aravind33b/UniCowV2) - Builds on UniCow with matching across pools.
 - [Walras](https://github.com/DeborahOlaboye/walras) - 60-second batches of public orders that clear at one price.
